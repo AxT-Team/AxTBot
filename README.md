@@ -4,7 +4,7 @@
 
 一个基于 Python 的高性能可扩展 Bot 框架。
 
-📖 完整文档请访问：[AxTBot-v2.2 | AxT Docs](https://docs.axtn.net/axtbot/v2.2/guide/intro.html)
+📖 完整文档请访问：[AxTBot-v2.2 | AxT Docs](https://docs.axtn.net/axtbot/)
 
 ---
 ## 📜 许可 | License
@@ -50,7 +50,7 @@ axtbot run
 ```
 ---
 ## 开发
-有关开发内容 详阅 [AxT Docs](https://docs.axtn.net/)
+有关开发内容 详阅 [AxT Docs](https://docs.axtn.net/axtbot/)
 
 ---
 ## To Do
